@@ -1,5 +1,5 @@
 
-* [Dar formato al read.me](https://docs.github.com/es/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax )
+[PARA DAR FORMATO AL READ.ME](https://docs.github.com/es/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax )
 
 **LIBROS DEL BLOQUE I (en orden):**
 1. [Scrum ](https://acceso.ispc.edu.ar/pluginfile.php/65062/mod_book/chapter/2356/Scrum_TS.pdf?time=1653130371454)
