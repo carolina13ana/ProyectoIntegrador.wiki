@@ -12,6 +12,7 @@
 
 ***
  [Instructivo para trabajar con Git y GitHub (???)](https://drive.google.com/file/d/1GUTRbYxs5KEE23Dv3T4NshUSVwT1TMaQ/view?usp=sharing)
+
 **ENCUENTROS SINCRÓNICOS DEL BLOQUE I (en orden):**
 * 12/5 [Scrum](https://drive.google.com/file/d/1k53JR0a9NG01DHVK7q7iVSflS0g8gmDQ/view)
 * 20/5 [Repaso y conceptos generales de Scrum](https://drive.google.com/file/d/1eeyoYfrjRPp-rMDs_oXmqSr1o1kaDaFY/view?usp=sharing)
